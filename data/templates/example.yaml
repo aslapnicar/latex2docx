@@ -1,0 +1,21 @@
+# Example rule file for template_creator
+# define styles that should be included in the generated .docx
+
+Normal:
+  font: Liberation Serif
+  size: 12
+
+"Heading 1":
+  font: Liberation Serif
+  size: 16
+  bold: true
+
+"Heading 2":
+  font: Liberation Serif
+  size: 14
+  italic: true
+
+Title:
+  font: Liberation Serif
+  size: 18
+  bold: true

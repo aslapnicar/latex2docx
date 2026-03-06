@@ -1,0 +1,6 @@
+pandoc
+python-docx
+pyyaml
+pytest
+pylint==4.0.5
+pylint-quotes @ git+https://github.com/4nds/pylint-quotes.git@e457ee41501255e771ddd32076d120f7a702bb8a

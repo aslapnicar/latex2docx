@@ -1,0 +1,30 @@
+{
+  "openInExternalApp.openMapper": [
+    {
+      // represent file extension name
+      "extensionName": "docx",
+      "apps": "C:/Program Files/Microsoft Office/root/Office16/WINWORD.EXE"
+    }
+  ],
+  "cSpell.words": [
+    "autopep",
+    "capsys",
+    "debugpy",
+    "elsarticle",
+    "Elsevier",
+    "mypy",
+    "pandoc",
+    "pycache",
+    "pylint",
+    "pytest",
+    "venv",
+    "yapf"
+  ],
+  "cSpell.language": "en, hr",
+  "cSpell.ignorePaths": [],
+  "editor.rulers": [80],
+  // "[python]": {
+  //   "editor.formatOnSave": true
+  // },
+  // "python.languageServer": "Pylance"
+}

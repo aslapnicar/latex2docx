@@ -1,0 +1,90 @@
+
+[tool.pylint.MASTER]
+# load-plugins = "pylint_quotes"
+# generated-members = "cv2.*"
+# extension-pkg-whitelist = "cv2"
+# ignore = "Name"
+# ignore-paths = '^Name/.*$'
+
+[tool.pylint.'MESSAGES CONTROL']
+enable = "useless-suppression, useless-return"
+disable = """
+    C0114, 
+    C0115, 
+    C0116,
+    C0321,
+    C0206,
+    C0201,
+    C0103,
+    E0015,
+    W0622,
+    W0621,
+    C0413,
+    C0411,
+"""
+# C0114 - missing-module-docstring
+# C0115 - missing-class-docstring
+# C0116 - missing-function-docstring
+# C0321 - multiple-statements
+# C0206 - consider-using-dict-items
+# C0201 - consider-iterating-dictionary
+# C0103 - invalid-name
+# E0015 - unrecognized-option
+# W0622 - redefined-builtin
+# W0621 - redefined-outer-name
+# C0413 - wrong-import-position
+# C0411 - wrong-import-order
+
+
+[tool.pylint.FORMAT]
+max-line-length = 79
+max-args = 10
+max-module-lines=5000
+
+string-quote = "single-avoid-escape"
+triple-quote = "double"
+docstring-quote = "double"
+
+
+[tool.mypy]
+
+
+[tool.pyright]
+extraPaths = ["./.venv/Lib/site-packages"]
+
+
+[tool.autopep8]
+max_line_length = 79
+experimental = true
+# aggressive = 3
+
+
+[tool.yapf]
+column_limit = 79
+indent_width = 4
+based_on_style = "pep8"
+
+
+[project]
+name = "latex2docx"
+version = "0.1.0"
+description = "Convert LaTeX files to Word documents using pandoc"
+dependencies = [
+    "pandoc",
+    "python-docx",
+    "pyyaml",
+    "pytest"  # included for development/tests
+]
+
+[project.scripts]
+latex2docx = "latex2docx.cli:main"
+create-template = "template_creator.cli:main"
+
+[tool.setuptools]
+# explicitly list the two packages in the flat layout so editable installs
+# do not pick up the top-level ``data`` directory as a package.
+packages = ["latex2docx", "template_creator"]
+
+[tool.black]
+line-length = 79
+skip-string-normalization = true

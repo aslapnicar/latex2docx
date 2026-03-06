@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Virtual environment
+venv/
+
+# Test artifacts
+.pytest_cache/
+
+# pandoc
+*.docx
+
+# Large data folders
+data/Elsevier_Article__elsarticle__Template/
