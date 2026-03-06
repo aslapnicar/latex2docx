@@ -15,3 +15,6 @@ venv/
 
 # Large data folders
 data/Elsevier_Article__elsarticle__Template/
+
+# Generated output
+dist/
